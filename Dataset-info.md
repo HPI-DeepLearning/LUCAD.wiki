@@ -1,4 +1,4 @@
-|folder                    |augmen[^1]|rot[^2]|trans[^3]|t[^4]|factor  |rat[^5]|resize                 |flip             |shuf[^6]|type  |started            | recall/precision/F1 on subset1    |
+|folder                    |augmen^1|rot[^2]|trans[^3]|t[^4]|factor  |rat[^5]|resize                 |flip             |shuf[^6]|type  |started            | recall/precision/F1 on subset1    |
 |-------------------------:|:---------|:------|:--------|:----|:-------|:------|:----------------------|:----------------|:-------|:-----|:------------|:------------|
 |v2_fonova100_high_res     |fonova        |xy     |[-2,2]   |-    |100(rnd) |-    |0.85,0.9,...,1.15(7)|-                |True    |memmap|2017-10-07/10:41:01| leakyrelunet: 0.775/0.311/0.44; with_tianchi: 0.751/0.458/0.569  |
 |v2_fonova25_high_res      |fonova        |xy     |[-2,2]   |-    |25(rnd) |-    |0.85,0.9,...,1.15(7)|-                |True    |memmap|2017-10-07/00:33:27| leakyrelunet: 0.782/0.416/0.543; with_tianchi : 0.711/0.508/0.593 |
