@@ -31,7 +31,7 @@
 
 (table was generated at 2017-10-05 08:17:38)
 
-[^1]: augmentation
+^1: augmentation
 [^2]: rotate
 [^3]: translate_limits
 [^4]: translate
